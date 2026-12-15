@@ -13,7 +13,7 @@ The site is static HTML, CSS, fonts, and images. Vercel can serve it with no fra
 3. Deploy. Production should track the `main` branch.
 4. In the project, open **Settings → Domains**, add `tekdraw.com`, and follow the DNS records Vercel shows at the registrar. Add `www.tekdraw.com` as well if that host should redirect to the apex.
 
-`https://tekdraw.com` then serves this page. The share preview is `og/tekdraw-mark.png`, a square image of the vertical logo on white, so WhatsApp and similar apps show the whole mark.
+`https://tekdraw.com` then serves this page. The share preview is `og/tekdraw-preview.png`, a square image of the vertical logo on white with extra margin, so a thumbnail crop still shows the whole mark.
 
 ## Local preview
 
