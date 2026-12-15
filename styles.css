@@ -106,20 +106,20 @@ p {
 }
 
 /*
-  The wordmark file has transparent padding in its viewBox (about 5.4% on the
-  left and 5.1% on the bottom). The transform only changes how that file is
-  painted, so the drawn artwork lines up with the rule and the type. The SVG
-  itself is unchanged.
+  TekDraw-Text-Final.svg has transparent padding in its viewBox (about 2.95%
+  on the left and 13.3% on the bottom). The transform only changes how that
+  file is painted, so the letters share a left edge with the rule and the
+  type. The SVG itself is unchanged.
 */
 .wordmark {
-  width: min(18rem, 100%);
+  width: min(15.5rem, 100%);
 }
 
 .wordmark img {
   display: block;
   width: 100%;
   height: auto;
-  transform: translateX(-6.064%) scale(1.12025);
+  transform: translateX(-3.135%) scale(1.0627);
   transform-origin: left bottom;
 }
 

@@ -29,8 +29,8 @@ Open `http://127.0.0.1:4173`.
 
 Logo files are used as supplied. Do not redraw or recolor them.
 
-- `brand/TekDraw-H-Final.svg` — horizontal wordmark on the page
+- `brand/TekDraw-Text-Final.svg` — wordmark on the page, without the standalone icon
+- `brand/TekDraw-H-Final.svg` — horizontal lockup, icon beside the wordmark
 - `brand/TekDraw-V-Final.svg` — vertical lockup, icon above the wordmark
-- `brand/TekDraw-Text-Final.svg` — wordmark without the standalone icon
 
 Favicons, `site.webmanifest`, and the Apple touch icon are in the site root and linked from `index.html`. Montserrat (latin, SIL Open Font License) is self-hosted in `fonts/`.
