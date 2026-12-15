@@ -1,2 +1,36 @@
 # TekDraw_Website
-TekDraw - Your Technical Drawing Solutions (tekdraw.com)
+
+TekDraw — Your Technical Drawing Solutions (tekdraw.com)
+
+A one-page site for TekDraw Solutions, a Tekla steel detailing studio in Dhaka. It is a coming-soon letterhead: the wordmark, tagline, and services, with a note that the new website is under construction.
+
+## Deploying on Vercel
+
+The site is static HTML, CSS, fonts, and images. Vercel can serve it with no framework and no build step.
+
+1. Import this GitHub repository in the Vercel dashboard.
+2. Leave the framework preset on **Other**. Leave the build command empty. If Vercel asks for an output directory, use `.` (the repository root). There is no `public` folder and no install step.
+3. Deploy. Production should track the `main` branch.
+4. In the project, open **Settings → Domains**, add `tekdraw.com`, and follow the DNS records Vercel shows at the registrar. Add `www.tekdraw.com` as well if that host should redirect to the apex.
+
+`https://tekdraw.com` then serves this page. The social preview image is `og/TekDraw-LinkedIn-Banner.png`.
+
+## Local preview
+
+From this folder:
+
+```bash
+python3 -m http.server 4173
+```
+
+Open `http://127.0.0.1:4173`.
+
+## Brand files
+
+Logo files are used as supplied. Do not redraw or recolor them.
+
+- `brand/TekDraw-H-Final.svg` — horizontal wordmark on the page
+- `brand/TekDraw-V-Final.svg` — vertical lockup, icon above the wordmark
+- `brand/TekDraw-Text-Final.svg` — wordmark without the standalone icon
+
+Favicons, `site.webmanifest`, and the Apple touch icon are in the site root and linked from `index.html`. Montserrat (latin, SIL Open Font License) is self-hosted in `fonts/`.
