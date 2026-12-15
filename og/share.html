@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>TekDraw sharing card</title>
+    <link rel="stylesheet" href="/styles.css">
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        width: 1200px;
+        height: 630px;
+        overflow: hidden;
+        background: #ffffff;
+      }
+
+      .card {
+        box-sizing: border-box;
+        width: 1200px;
+        height: 630px;
+        padding: 64px 72px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+      }
+
+      .card .lockup {
+        width: 100%;
+        max-width: none;
+      }
+
+      .card .wordmark {
+        width: 500px;
+      }
+
+      .card .domain {
+        margin-bottom: 0.4rem;
+        font-size: 28px;
+        letter-spacing: 0.18em;
+      }
+
+      .card .rule {
+        height: 3px;
+        margin-top: 26px;
+      }
+
+      .card .tagline {
+        margin-top: 28px;
+        font-size: 44px;
+        letter-spacing: -0.02em;
+      }
+
+      .card .services {
+        width: max-content;
+        max-width: 100%;
+        margin-top: 18px;
+        font-size: 20px;
+        letter-spacing: 0.149em;
+        line-height: 1.35;
+        flex-wrap: nowrap;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <header class="lockup">
+        <div class="lockup-top">
+          <h1 class="wordmark">
+            <img src="/brand/TekDraw-Text-Final.svg" alt="" width="1525" height="339">
+          </h1>
+          <p class="domain">tekdraw.com</p>
+        </div>
+        <div class="rule" role="presentation"></div>
+        <p class="tagline">Your Technical Drawing Solutions</p>
+        <p class="services">
+          <span class="item">Tekla&nbsp;steel&nbsp;detailing<span class="sep" aria-hidden="true">·</span></span>
+          <span class="item">Shop&nbsp;&amp;&nbsp;erection&nbsp;drawings<span class="sep" aria-hidden="true">·</span></span>
+          <span class="item">GA<span class="sep" aria-hidden="true">·</span></span>
+          <span class="item">BOM/MTO<span class="sep" aria-hidden="true">·</span></span>
+          <span class="item">NC/DXF</span>
+        </p>
+      </header>
+    </div>
+  </body>
+</html>
