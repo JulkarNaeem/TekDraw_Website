@@ -2,7 +2,7 @@
 
 TekDraw — Your Technical Drawing Solutions (tekdraw.com)
 
-A one-page site for TekDraw Solutions, a Tekla steel detailing studio in Dhaka. It is a coming-soon letterhead: the wordmark, tagline, and services, with a note that the new website is under construction.
+A one-page site for TekDraw Solutions, a Tekla steel detailing studio in Dhaka. Sections: hero drawing sheet with title block, services, sample sheets, process, free sample offer, and contact. All drawings are illustrative samples with placeholder values.
 
 ## Deploying on Vercel
 
@@ -30,7 +30,11 @@ Open `http://127.0.0.1:4173`.
 Logo files are used as supplied. Do not redraw or recolor them.
 
 - `brand/TekDraw-Text-Final.svg` — wordmark on the page, without the standalone icon
-- `brand/TekDraw-H-Final.svg` — horizontal lockup, icon beside the wordmark
+- `brand/TekDraw-H-Final.svg` — horizontal lockup, icon beside the wordmark (used in the header, title block and footer)
 - `brand/TekDraw-V-Final.svg` — vertical lockup, icon above the wordmark
 
 Favicons, `site.webmanifest`, and the Apple touch icon are in the site root and linked from `index.html`. Montserrat (latin, SIL Open Font License) is self-hosted in `fonts/`.
+
+## Drawings
+
+`assets/services/` and `assets/sheets/` hold the illustrative line drawings (SVG). Replace the sample sheets with real, client-approved sheets before launch.
