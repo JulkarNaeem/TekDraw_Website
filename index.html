@@ -288,6 +288,36 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(0,195,224,.4);bor
 .form-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
 .form-status{margin:18px 0 0;font-size:.94rem;display:none;white-space:pre-wrap;word-break:break-word}
 .form-status.show{display:block;background:#eaf8fc;padding:16px 18px;color:var(--navy)}
+
+/* contact — short, WhatsApp first */
+.contact-wrap{max-width:980px;margin:0 auto}
+.contact-wrap h2{color:var(--navy)}
+.contact-grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start;margin-top:8px}
+.contact-fast{border:1px solid var(--line);padding:34px;display:flex;flex-direction:column;gap:14px;background:var(--paper)}
+.contact-fast h3,.contact-form h3{margin:0;font-size:1.35rem;color:var(--navy)}
+.contact-fast p{margin:0}
+.wa-btn{display:flex;align-items:center;gap:16px;background:var(--navy);color:#fff!important;text-decoration:none;padding:20px 22px;min-height:76px;border:1px solid var(--navy)}
+.wa-btn:hover{background:#063a6e}
+.wa-btn svg{flex:0 0 34px;width:34px;height:34px;fill:var(--cyan)}
+.wa-btn b{display:block;font-size:1.22rem;line-height:1.25}
+.wa-btn span{display:block;color:rgba(255,255,255,.85);font-size:.98rem}
+.wa-btn .arr{margin-left:auto;font-size:1.3rem;color:var(--cyan);font-weight:800}
+.mail-btn{display:flex;align-items:center;gap:16px;background:var(--paper);color:var(--ink)!important;text-decoration:none;padding:18px 22px;min-height:68px;border:1px solid var(--ink)}
+.mail-btn:hover{border-color:var(--cyan);background:#eef8fb}
+.mail-btn b{display:block;font-size:1.08rem;line-height:1.25;word-break:break-all}
+.mail-btn span{display:block;color:var(--muted);font-size:.92rem}
+.mail-btn .arr{margin-left:auto;font-size:1.2rem;color:var(--navy);font-weight:800}
+.contact-meta{list-style:none;margin:6px 0 0;padding:16px 0 0;border-top:1px solid var(--line);display:grid;gap:8px;font-size:.95rem}
+.contact-meta b{color:var(--ink)}
+.contact-form{border:1px solid var(--line);padding:34px;background:var(--wash);display:flex;flex-direction:column}
+.contact-form .form-note{margin:6px 0 20px}
+.contact-form .field{margin-bottom:16px}
+.contact-form textarea{min-height:110px}
+.wa-submit{width:100%;font-size:1.05rem;min-height:60px}
+.wa-submit::after{content:"↗"}
+.form-alt{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:16px}
+.form-alt button{background:none;border:0;padding:10px 2px;min-height:44px;color:var(--navy);font-weight:700;cursor:pointer;text-decoration:underline;text-decoration-color:var(--cyan);text-decoration-thickness:3px;text-underline-offset:5px}
+@media(max-width:820px){.contact-grid2{grid-template-columns:1fr}.contact-fast,.contact-form{padding:26px 22px}}
 /* footer */
 footer.site{background:var(--navy);color:rgba(255,255,255,.82);padding:80px 0 44px}
 .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:48px}
@@ -570,7 +600,7 @@ Hover any cell.</p>
 <p>Sample sheets are shown below, and one detail can be drafted free as a sample — so you can
 judge the sheet, the marks and the notes before sending a full set.</p></div>
 <div class="sec-cta" style="justify-content:center"><a class="btn cyan" href="#contact">Request a free sample</a></div>
-<p class="hint">Need a format not listed? Ask in the RFQ — if Tekla can export it, we will advise.</p>
+<p class="hint">Need a format not listed? Ask us on WhatsApp — if Tekla can export it, we will advise.</p>
 </div></section>
 
 <!-- SAMPLES -->
@@ -735,70 +765,49 @@ drivers, and the model is chosen with you at kickoff. Hover a model.</p></div>
 <section class="block wash reveal" id="faq"><div class="wrap">
 <h2>FAQ — about our steel detailing</h2>
 <p class="sub">Short answers, including location and hours — up front, not buried.
-Didn't find an answer? Email <a href="mailto:info@tekdraw.com">info@tekdraw.com</a> directly.</p>
+Didn't find an answer? WhatsApp <a href="https://wa.me/8801339396660?text=Hi%20TekDraw%2C%20I%20need%20steel%20detailing.%20My%20project%3A%20" target="_blank" rel="noopener">+880 1339-396660</a> or email <a href="mailto:info@tekdraw.com">info@tekdraw.com</a>.</p>
 <div id="faqList">
 <details><summary>What do you need to start?</summary><p>Design GA drawings, sections, connection details or schedules, your mark/numbering system if you have one, and your title block. Gaps are listed as RFIs at design review, before modelling — you see the list before committing to full scope.</p></details>
-<details><summary>Metric or imperial?</summary><p>Both. Drawings, dimensions and reports are issued in mm or ft-in to match your shop and site practice. Tell us in the RFQ form; mixing units mid-job is avoided by agreeing at kickoff.</p></details>
+<details><summary>Metric or imperial?</summary><p>Both. Drawings, dimensions and reports are issued in mm or ft-in to match your shop and site practice. Tell us when you message us; mixing units mid-job is avoided by agreeing at kickoff.</p></details>
 <details><summary>Which design code do you follow?</summary><p>The engineer of record sets the code and the design. TekDraw details to the architect's and structural engineer's design; doubts become RFIs and proposals are marked “PROPOSED — for EOR approval”. We do not claim a code as our own or size connections on assumption.</p></details>
 <details><summary>Do we get the Tekla model / IFC?</summary><p>Yes, where agreed in scope: Tekla model for continued work and IFC for coordination. File exchange format and Tekla version (2026) are agreed at kickoff so nothing arrives unopenable.</p></details>
 <details><summary>How do revisions work?</summary><p>Markups and design changes enter the revision log, sheets are re-issued with revision triangles and tables, and the log shows which RFI or markup each revision answers. Minor fixes are included; significant changes are quoted and approved first.</p></details>
-<details><summary>Is our work confidential? NDA?</summary><p>Yes — NDA available on request, tick it in the RFQ. Your files are used only for your job, and your project is never named publicly without permission.</p></details>
+<details><summary>Is our work confidential? NDA?</summary><p>Yes — NDA available on request — just ask on WhatsApp or email. Your files are used only for your job, and your project is never named publicly without permission.</p></details>
 <details><summary>Where are you, and when do you reply?</summary><p>Dhaka, Bangladesh · GMT+6. That overlaps GCC and UK/EU mornings and US evenings. Send files any time to info@tekdraw.com — we reply with scope and next steps.</p></details>
 <details><summary>How does the free sample work?</summary><p>Send one connection, stair or platform detail. It is drafted and double-checked to the same standard as a paid job, free, so you can judge the sheet, the marks and the notes before sending a full set. No obligation after.</p></details>
 </div>
 <div class="sec-cta"><a class="btn" href="#contact">Send a drawing set</a><p>Still deciding? The free sample answers it faster than this page can.</p></div>
 </div></section>
 
-<!-- CONTACT / RFQ -->
-<section class="block reveal" id="contact"><div class="wrap">
-<h2>Get your free quote today</h2>
-<p class="sub">The more of this you fill in, the sharper the quote. You get questions, an RFI list,
-or a quote with scope and assumptions stated.</p>
-<div class="contact-grid">
-<div class="contact-info">
-<dl>
-<div><dt>Email — always works</dt><dd><a href="mailto:info@tekdraw.com">info@tekdraw.com</a></dd></div>
-<div><dt>Location / time zone</dt><dd>Dhaka, Bangladesh · GMT+6</dd></div>
-<div><dt>Confidentiality</dt><dd>NDA on request <span class="note">— files used only for your job</span></dd></div>
-<div><dt>Free sample</dt><dd>One detail, checked free <span class="note">— choose it in Scope</span></dd></div>
-</dl>
-<div class="note-panel"><b>TekDraw team · <a href="mailto:info@tekdraw.com">info@tekdraw.com</a></b>
-<p>We reply with scope and next steps. Find us on
-<a href="https://www.linkedin.com/company/tekdraw" target="_blank" rel="noopener">LinkedIn</a>.</p></div>
+<!-- CONTACT -->
+<section class="block reveal" id="contact"><div class="wrap"><div class="contact-wrap">
+<h2>Send your drawing. Get a quote.</h2>
+<p class="sub" style="margin-bottom:32px">WhatsApp is fastest — attach your drawing there. We reply with scope and next steps. Dhaka, Bangladesh · GMT+6.</p>
+<div class="contact-grid2">
+<div class="contact-fast">
+<h3>Message us now</h3>
+<a class="wa-btn" href="https://wa.me/8801339396660?text=Hi%20TekDraw%2C%20I%20need%20steel%20detailing.%20My%20project%3A%20" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 4.54 0 8.23 3.7 8.23 8.24 0 4.54-3.69 8.23-8.23 8.23zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28z"/></svg><span style="color:#fff"><b>WhatsApp TekDraw</b><span>+880 1339-396660</span></span><span class="arr" aria-hidden="true">↗</span></a>
+<a class="mail-btn" href="mailto:info@tekdraw.com?subject=Steel%20detailing%20quote%20—%20TekDraw"><span><b>info@tekdraw.com</b><span>Email your drawing set</span></span><span class="arr" aria-hidden="true">↗</span></a>
+<ul class="contact-meta">
+<li><b>Free sample:</b> one detail, checked free — just ask.</li>
+<li><b>NDA:</b> available on request before you share files.</li>
+<li><b>Also on</b> <a href="https://www.linkedin.com/company/tekdraw" target="_blank" rel="noopener">LinkedIn</a></li>
+</ul>
 </div>
-
-<form class="quote" id="quoteForm">
-<h3>Request a quote / free sample</h3>
-<p class="form-note">“Build email draft” opens your email app addressed to info@tekdraw.com with
-these details filled in — attach your drawing set there before sending. “Copy summary” puts the
-same text on your clipboard.</p>
-<div class="f-grid">
-<div class="field"><label for="f-name">Your name *</label><input id="f-name" autocomplete="name" required placeholder="Full name"></div>
-<div class="field"><label for="f-company">Company</label><input id="f-company" autocomplete="organization" placeholder="Fabricator / PEB maker / engineering firm"></div>
-<div class="field"><label for="f-email">Email *</label><input id="f-email" type="email" autocomplete="email" required placeholder="you@company.com"></div>
-<div class="field"><label for="f-type">Project type</label><select id="f-type">
-<option>Structural steel — industrial / multi-storey</option><option>PEB / portal frame</option>
-<option>Miscellaneous — stairs / platforms / rails</option><option>Mixed / other</option></select></div>
-<div class="field"><label for="f-scope">Scope</label><select id="f-scope">
-<option>Free sample — one detail</option><option>Full detailing — model + GA + shop drawings</option>
-<option>Shop drawings only</option><option>GA / erection drawings only</option>
-<option>BOM / MTO / NC-DXF only</option><option>Stairs / platforms / handrails</option><option>Other</option></select></div>
-<div class="field"><label for="f-tonnage">Approx. tonnage</label><input id="f-tonnage" inputmode="decimal" placeholder="e.g. 120 t — or “not sure”"></div>
-<div class="field"><label for="f-units">Units</label><select id="f-units">
-<option>Metric (mm)</option><option>Imperial (ft-in)</option><option>Either — advise me</option></select></div>
-<div class="field"><label for="f-deadline">Deadline</label><input id="f-deadline" type="date"></div>
-<div class="field"><label for="f-stage">Input stage</label><select id="f-stage">
-<option>Design set complete</option><option>Design set partial — gaps expected</option>
-<option>Concept / GA only</option><option>Existing model to continue</option></select></div>
-<div class="field"><label for="f-standards">Standards / title block</label><input id="f-standards" placeholder="Your standards, mark system, title block — or “use yours”"></div>
-<div class="field full"><label for="f-files">Files you will attach</label><input id="f-files" placeholder="e.g. Design GA PDF + connection schedule (attach in email)"></div>
-<div class="field full"><label for="f-msg">Job notes</label><textarea id="f-msg" placeholder="Structure, geometry, connection types, field measurement, anything that drives price or programme…"></textarea></div>
-<div class="field full"><div class="nda"><input type="checkbox" id="f-nda"><label for="f-nda">Please send an NDA before I share files. (Noted in the email draft — nothing is signed on this page.)</label></div></div>
+<form class="contact-form" id="quoteForm">
+<h3>Or write it here</h3>
+<p class="form-note">Three lines is enough. This opens WhatsApp with your message ready — attach your drawing there, then tap send.</p>
+<div class="field"><label for="f-name">Your name</label><input id="f-name" autocomplete="name" placeholder="Full name"></div>
+<div class="field"><label for="f-contact">Your email or WhatsApp</label><input id="f-contact" autocomplete="email" placeholder="you@company.com or +1 …"></div>
+<div class="field"><label for="f-msg">Project details</label><textarea id="f-msg" placeholder="e.g. PEB warehouse, approx. 120 t, need shop drawings + NC files. Deadline end of month."></textarea></div>
+<button class="btn wa-submit" type="submit">Send via WhatsApp</button>
+<div class="form-alt">
+<button type="button" id="emailBtn">Email instead</button>
+<button type="button" id="copyBtn">Copy message</button>
 </div>
-<div class="form-actions"><button class="btn" type="submit">Build email draft</button>
-<button class="btn ghost" type="button" id="copyBtn">Copy summary</button></div>
 <p class="form-status" id="formStatus" role="status"></p>
 </form>
+</div>
 </div></div></section>
 </main>
 
@@ -807,10 +816,10 @@ same text on your clipboard.</p>
 <div><div class="fbrand"><img class="brand-icon" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iTGF5ZXJfMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHZpZXdCb3g9IjkyLjkyIC00LjA0IDQ3Ni44MiA0NzYuODIiPgogIDwhLS0gR2VuZXJhdG9yOiBBZG9iZSBJbGx1c3RyYXRvciAzMC4zLjAsIFNWRyBFeHBvcnQgUGx1Zy1JbiAuIFNWRyBWZXJzaW9uOiAyLjEuMyBCdWlsZCAxODIpICAtLT4KICA8ZGVmcz4KICAgIDxzdHlsZT4KICAgICAgLnN0MCB7CiAgICAgICAgZmlsbDogI2ZmZjsKICAgICAgfQoKICAgICAgLnN0MSB7CiAgICAgICAgZmlsbDogIzAwYzNlMDsKICAgICAgfQoKICAgICAgLnN0MiB7CiAgICAgICAgZmlsbDogIzAyMjE0NDsKICAgICAgfQogICAgPC9zdHlsZT4KICA8L2RlZnM+CiAgPGc+CiAgICA8cGF0aCBjbGFzcz0ic3QyIiBkPSJNNDczLjA2LDM5Mi44OGMtNi43NCw1LjgyLTE0LjM5LDExLjg0LTIyLjAzLDE2LjU4LTguNTYsNS4zMS0xNi4zNiw5LjYtMjMuMzksMTIuODgtOS41Niw0LjQ1LTE5LjgyLDguMDktMzAuNTUsMTEuNC0xNC44Niw0LjU5LTI5LjY0LDcuMTctNDUuNDgsOC44My05LjM3Ljk4LTE4LjU0LDEuMjctMjcuNTIuODYtMTUuOTctLjcyLTMxLjY5LTIuOTgtNDcuMTYtNi43OC0xMS4xNS0yLjc0LTIxLjk4LTYuNDMtMzIuNTktMTAuODgtMjEuMTItOC44Ni00MC4xMy0yMC43NC01Ny4wNC0zNS42My0xMy4xNy0xMS42LTI0LjkyLTI0LjktMzUuMjYtMzkuOS00LjI2LTYuMTgtNy45My0xMy4yNy0xMS40MS0xOS44OC03LjItMTMuNjctMTIuNjEtMjcuNzctMTYuMjEtNDIuMy0yLjc2LTExLjEyLTQuNjItMjEuOTgtNS42LTMyLjU5LTIuMDMtMjIuMDYtLjA1LTQ1LjQyLDUuMTItNjcuMTIsMS44NS03Ljc3LDMuOTQtMTQuNzMsNi4yNS0yMC45Ljc0LTEuOTcsMi4xNC01LjQ3LDQuMi0xMC41MSw1LjQzLTEzLjMsMTIuNzUtMjUuNDUsMjAuNC0zNy4xMywyLjUxLTMuODMsNC45Ny03LjI5LDcuMzctMTAuMzcsNy40LTkuNDgsMTUtMTguMTksMjMuNjUtMjUuOTYsNy4xOC02LjQ1LDE0LjkyLTEzLjA1LDIxLjk0LTE3Ljc4LDIuMzktMS42MSw0Ljc5LTMuMjMsNy4xOS00Ljg4LDUuOS00LjAzLDEyLjA3LTcuNDMsMTguMDMtMTAuNzUsMi4zOS0xLjM0LDUuMTYtMi43MSw4LjI5LTQuMTIsNC44LTIuMTYsOS41OC00LjE2LDE0LjM0LTUuOTgsMTcuNjktNi43NywzNS43OC0xMS4yMiw1NC4yOS0xMy4zNSwzLjM3LS4zOSw3LjI1LS43NSwxMS42NC0xLjA4LDEwLjg5LS44MiwyMS42Ni0uMzcsMzIuMzkuNzgsNy42OC44MiwxNS45MywyLjE5LDI0Ljc0LDQuMTEsOC40NSwxLjg0LDE2LDMuOTgsMjIuNjQsNi40MiwxMS4yNiw0LjE0LDIyLjM2LDguODMsMzIuOTMsMTQuNzMsMTguODgsMTAuNTIsMzYuMDQsMjMuMjMsNTAuNzMsMzguNzcsNi4yOCw2LjY1LDEyLjIzLDEzLjY0LDE3LjgzLDIwLjk4LDEuNywyLjIzLDMuMDksNC44Miw0LjcyLDcuMDksMy4xOCw0LjQxLDUuNTMsOCw3LjA4LDEwLjc3LDIuMTgsMy44OSw0LjQ2LDguMTEsNi44NSwxMi42NSwyLjMxLDQuMzksNC4zNiw4LjcyLDYuMTQsMTMsOC45NiwyMS40OCwxNC40MSw0NC4xMiwxNi4zNCw2Ny45Mi41OCw3LjEzLjgsMTMuNzIuNjYsMTkuNzktLjQ3LDIwLjE0LTQuMzEsNDAuMDgtMTAuNDQsNTkuNjItLjUxLDEuNjItMi4yNyw2LjIzLTUuMjksMTMuODEtNi4xMiwxNS4zNy0xNC4yNCwyOS4yNy0yNC4xNCw0Mi43Ny05LjA5LDEyLjQxLTE5LjY0LDIzLjc4LTMxLjYzLDM0LjEzWk0zNTcuMDksMTY0Ljk2YzcuNjUtLjA3LDE1LjQ0LDEuMjUsMjMuMzcsMy45Nyw0Ljk1LDEuNjksOC40NCwyLjk4LDEwLjQ4LDMuODcsNS4zNywyLjM1LDkuODUsNS45NSwxNC40OCw5LjI2LDEuNzgsMS4yNywzLjI4LDIuNTUsNC41MiwzLjg3LDIuODEsMi45Nyw1LjIyLDUuNjQsNy4yMyw4LDMuMjcsMy44NSw1LjkzLDkuMDIsOC4zNSwxMy40LDEuMjEsMi4xOCwyLjMxLDQuNzYsMy4zLDcuNzUsMS41NCw0LjYxLDIuNjUsOC43LDMuMzMsMTIuMjgsMSw1LjIxLDEuNTEsMTEuMDMsMS41MiwxNy40NywwLDYuODctLjkyLDEzLjU1LTIuNzgsMjAuMDMtMy4yNywxMS4zOS04Ljk3LDIyLjU4LTE2Ljc1LDMxLjktNy45MSw5LjQ3LTE3LjY0LDE1LjY0LTI4LjkzLDIwLjQ3LTQuOSwyLjEtOS43OSwzLjYxLTE0LjY3LDQuNTMtMi45Ny41Ni02LjQ0LDEtMTAuMzksMS4zLTEwLjQzLjgyLTIwLjAxLDEuMDktMjkuNjYuNTctMi44MS0uMTUtNS4zNS0uMjYtNy42Mi0uMzJ2NTQuNjhjNC4zNS0uMDYsMTIuMTQtLjExLDIzLjM3LS4xNSwxMC42Mi0uMDQsMjAuNjQtLjc0LDMwLjA2LTIuMTIsOC4yLTEuMTksMTUuNTYtMi44MywyMi4wOS00LjkxLDYuMTMtMS45NSwxMy41LTQuODcsMjIuMTItOC43Niw1LjcyLTIuNTgsMTAuOTctNi4wMSwxNi4yNy05LjQsMi4xMi0xLjM1LDQuMTItMi44NCw2LjAyLTQuNDYsNC4wNy0zLjQ3LDguOC02LjgyLDEyLjQ2LTEwLjY3LDYuNC02LjcxLDExLjc2LTEzLjExLDE2LjA4LTE5LjIxLDUuNjQtNy45NiwxMC4zNC0xNy4xMywxNC4wOS0yNy41Mi43NS0yLjA5LDEuNjUtNC43OSwyLjY4LTguMTEsMS43Ni01LjYyLDMuMTktMTAuNzMsNC0xNi41MywxLjE5LTguNTYsMS43Ny0xNi4yMSwxLjcxLTIyLjk2LS4wNC01Ljk3LS42Ny0xMS45OC0xLjI1LTE3LjUtLjM5LTMuNjgtMS4xNi04LjEtMi4yOS0xMy4yNy0xLjQzLTYuNTMtMy43NS0xMy4xLTYuMjEtMTkuOC0xLjQ2LTMuOTktMy4yNi03Ljc4LTUuMzgtMTEuMzctMy4wMS01LjA3LTUuNzMtMTAuNS05LjMzLTE1LjM2LTMuMjgtNC40Mi02LjU2LTguNjItOS44Ny0xMi41OC0yLjE3LTIuNjEtNC42OS01LjE1LTcuNTQtNy42MS02LjYyLTUuNzItMTIuODgtMTEuODgtMjAuNzEtMTYuMTktMS40LS43Ny0yLjY1LTEuNTYtMy43NC0yLjM3LTEuNzItMS4yOC0yLjk3LTIuMTEtMy43NS0yLjUtNy4zMS0zLjY0LTE0LjYzLTYuNzktMjEuOTQtOS40NC01Ljk0LTIuMTYtMTEuMDctMy42NC0xNS4zOS00LjQ1LTktMS42OS0xOC43OS0yLjYtMjkuMzUtMi43NGwtMTg4LjguMDJjLTIuMDIsMi44MS00LjA1LDUuNjMtNi4xLDguNDYtLjQxLjU2LTEuMTUsMS45NS0yLjI0LDQuMTUtLjE2LjMyLS4yNC42Ny0uMjQsMS4wMnY0My4yaDc3LjAyYy0uMDIsMTEuMDQtLjAzLDYzLjE1LDAsMTU2LjM0LDAsNC4wMS4wMiw4LC4wNywxMS45OS4wMiwxLjk0LjIxLDMuODQuNTYsNS43Ljk2LDUuMDQsMi40Miw5Ljg1LDQuMzgsMTQuNDMsNC4yOSwxMCwxMS4yNiwxNy4wNSwyMC45MSwyMS4xNSw5LjE0LDMuODgsMTkuMjQsMy43OCwyOC45NSwzLjYzdi0yMTMuMmw2NS41Ni4wNVpNMzE3LjYsMjc1LjI5YzUuMiw1LjY0LDExLjgxLDkuODMsMTkuMjQsMTEuNywxNy4wNSw0LjI5LDM1LjQ0LTQuODcsNDIuODgtMjAuMjYsNS4wNy0xMC41LDUuNDItMjEuMjIsMS4wNS0zMi4xOC0xLjY1LTQuMTItNC4xMy03LjUtNy4yNS0xMC44OC01LjIxLTUuNjQtMTEuODEtOS44My0xOS4yNS0xMS43LTE3LjA1LTQuMjktMzUuNDQsNC44Ny00Mi44NywyMC4yNi01LjA3LDEwLjUtNS40MiwyMS4yMi0xLjA2LDMyLjE4LDEuNjUsNC4xMyw0LjEzLDcuNSw3LjI1LDEwLjg4WiIvPgogICAgPHBhdGggY2xhc3M9InN0MCIgZD0iTTM1Ny4wNSwxMDguMDJsLjA0LDU2Ljk1LTY1LjU2LS4wNXYyMTMuMmMtOS43MS4xNS0xOS44MS4yNS0yOC45NS0zLjYzLTkuNjQtNC4wOS0xNi42MS0xMS4xNC0yMC45MS0yMS4xNS0xLjk2LTQuNTgtMy40Mi05LjM5LTQuMzgtMTQuNDMtLjM1LTEuODYtLjU0LTMuNzYtLjU2LTUuNy0uMDUtMy45OS0uMDctNy45OC0uMDctMTEuOTktLjAyLTkzLjE5LS4wMi0xNDUuMywwLTE1Ni4zNGgtNzcuMDJ2LTQzLjJjMC0uMzYuMDgtLjcxLjI0LTEuMDIsMS4wOS0yLjIxLDEuODQtMy41OSwyLjI0LTQuMTUsMi4wNS0yLjgzLDQuMDktNS42NSw2LjEtOC40NmwxODguOC0uMDJaIi8+CiAgICA8cGF0aCBjbGFzcz0ic3QxIiBkPSJNMzU3LjA5LDE2NC45NmwtLjA0LTU2Ljk1YzEwLjU2LjE0LDIwLjM1LDEuMDUsMjkuMzUsMi43NCw0LjMyLjgxLDkuNDUsMi4yOSwxNS4zOSw0LjQ1LDcuMzEsMi42NSwxNC42Myw1LjgsMjEuOTQsOS40NC43OC4zOSwyLjAzLDEuMjIsMy43NSwyLjUsMS4xLjgxLDIuMzQsMS42LDMuNzQsMi4zNyw3LjgzLDQuMzEsMTQuMDgsMTAuNDcsMjAuNzEsMTYuMTksMi44NiwyLjQ2LDUuMzcsNSw3LjU0LDcuNjEsMy4zLDMuOTcsNi41OSw4LjE2LDkuODcsMTIuNTgsMy42LDQuODYsNi4zMywxMC4yOSw5LjMzLDE1LjM2LDIuMTMsMy42LDMuOTIsNy4zOSw1LjM4LDExLjM3LDIuNDUsNi43LDQuNzgsMTMuMjYsNi4yMSwxOS44LDEuMTMsNS4xNywxLjksOS41OSwyLjI5LDEzLjI3LjU5LDUuNTIsMS4yMSwxMS41MywxLjI1LDE3LjUuMDUsNi43NC0uNTIsMTQuMzktMS43MSwyMi45Ni0uODEsNS44LTIuMjUsMTAuOS00LDE2LjUzLTEuMDMsMy4zMi0xLjkzLDYuMDItMi42OCw4LjExLTMuNzUsMTAuMzktOC40NSwxOS41Ni0xNC4wOSwyNy41Mi00LjMyLDYuMS05LjY4LDEyLjUtMTYuMDgsMTkuMjEtMy42NywzLjg1LTguNCw3LjItMTIuNDYsMTAuNjctMS45LDEuNjItMy45LDMuMTEtNi4wMiw0LjQ2LTUuMjksMy4zOS0xMC41NSw2LjgyLTE2LjI3LDkuNC04LjYyLDMuODktMTUuOTksNi44MS0yMi4xMiw4Ljc2LTYuNTMsMi4wOC0xMy45LDMuNzItMjIuMDksNC45MS05LjQyLDEuMzctMTkuNDQsMi4wOC0zMC4wNiwyLjEyLTExLjIzLjA0LTE5LjAyLjA5LTIzLjM3LjE1di01NC42OGMyLjI2LjA2LDQuOC4xNyw3LjYyLjMyLDkuNjUuNTIsMTkuMjMuMjUsMjkuNjYtLjU3LDMuOTUtLjMxLDcuNDItLjc0LDEwLjM5LTEuMyw0Ljg4LS45Miw5Ljc3LTIuNDIsMTQuNjctNC41MywxMS4yOS00Ljg0LDIxLjAyLTExLDI4LjkzLTIwLjQ3LDcuNzktOS4zMiwxMy40OS0yMC41MSwxNi43NS0zMS45LDEuODYtNi40OCwyLjc4LTEzLjE2LDIuNzgtMjAuMDMsMC02LjQ0LS41MS0xMi4yNi0xLjUyLTE3LjQ3LS42OS0zLjU4LTEuOC03LjY3LTMuMzMtMTIuMjgtLjk5LTIuOTgtMi4wOS01LjU2LTMuMy03Ljc1LTIuNDItNC4zOC01LjA4LTkuNTUtOC4zNS0xMy40LTItMi4zNi00LjQxLTUuMDItNy4yMy04LTEuMjQtMS4zMS0yLjc1LTIuNi00LjUyLTMuODctNC42My0zLjMxLTkuMTEtNi45MS0xNC40OC05LjI2LTIuMDMtLjg5LTUuNTItMi4xOC0xMC40OC0zLjg3LTcuOTQtMi43MS0xNS43My00LjA0LTIzLjM3LTMuOTdaIi8+CiAgICA8cGF0aCBjbGFzcz0ic3QxIiBkPSJNMzE3LjYsMjc1LjI5Yy0zLjEyLTMuMzgtNS42LTYuNzUtNy4yNS0xMC44OC00LjM3LTEwLjk2LTQuMDEtMjEuNjksMS4wNi0zMi4xOCw3LjQzLTE1LjM5LDI1LjgyLTI0LjU1LDQyLjg3LTIwLjI2LDcuNDQsMS44NywxNC4wNCw2LjA1LDE5LjI1LDExLjcsMy4xMiwzLjM4LDUuNiw2Ljc1LDcuMjUsMTAuODgsNC4zNywxMC45Niw0LjAyLDIxLjY5LTEuMDUsMzIuMTgtNy40MywxNS4zOS0yNS44MiwyNC41NS00Mi44OCwyMC4yNi03LjQ0LTEuODctMTQuMDQtNi4wNS0xOS4yNC0xMS43WiIvPgogIDxjaXJjbGUgY3g9IjMzMS4zMyIgY3k9IjIzNC4zNyIgcj0iMjMzIiBmaWxsPSJub25lIiBzdHJva2U9IiMwMEMzRTAiIHN0cm9rZS13aWR0aD0iMTAiLz4KICA8L2c+Cjwvc3ZnPgo=" alt="" aria-hidden="true"><img class="brand-logo" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iTGF5ZXJfMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHZpZXdCb3g9IjU4Mi40NSA2OC41MCAxNTI1LjMzIDMzOC44MCI+CiAgPCEtLSBURDI6IHdvcmRtYXJrIG9ubHkuIEJ1aWx0IGZyb20gVGVrRHJhdy1ILnN2ZyBwYXRoIGRhdGEgKHVubW9kaWZpZWQpLiBHbHlwaCA9IGhpcyBpY29uIFQgKGN5YW4pICsgRCAobmF2eSkgKyBkb3QsIHNjYWxlZCB2aWEgZ3JvdXAgdHJhbnNmb3JtLiAtLT4KICA8ZGVmcz4KICAgIDxzdHlsZT4KICAgICAgLnN0MCB7CiAgICAgICAgZmlsbDogI2ZmZjsKICAgICAgfQoKICAgICAgLnN0MSB7CiAgICAgICAgZmlsbDogIzAwYzNlMDsKICAgICAgfQoKICAgICAgLnN0MiB7CiAgICAgICAgZmlsbDogI0ZGRkZGRjsKICAgICAgfQogICAgPC9zdHlsZT4KICA8L2RlZnM+CiAgPGcgaWQ9IlRlayI+CiAgICA8cGF0aCBjbGFzcz0ic3QyIiBkPSJNNjI3LjQ1LDE2NC4wNHYtNTAuMTdjMC0uMTkuMTUtLjM0LjM0LS4zNGgyMDEuNTljLjE5LDAsLjM0LjE1LjM0LjM0djUwLjI0YzAsLjE5LS4xNS4zNC0uMzQuMzRoLTcyLjgxYy0uMTksMC0uMzQuMTUtLjM0LjM0aDB2MTkyLjcyYzAsLjE5LS4xNS4zNC0uMzQuMzRoLTU3LjA1Yy0uMTksMC0uMzQtLjE1LS4zNC0uMzR2LTE5Mi43OWMwLS4xOS0uMTUtLjM0LS4zNC0uMzRoLTcwLjM3Yy0uMTksMC0uMzQtLjE1LS4zNC0uMzRaIi8+CiAgICA8cGF0aCBjbGFzcz0ic3QyIiBkPSJNODYxLjA4LDI4Mi42OGM1LjA5LDIyLjQxLDIxLjU1LDM0LjQzLDQzLjY5LDM1LjAxLDE4LjM3LjQ3LDMyLjM5LTYuNTksNDMuMjUtMjIuMDQsMTMuNTgsOC4zOCwyNy4zNywxNS42NSw0MS4yOSwyMS43Ny01Ljk3LDkuNDUtMTIuMDcsMTYuNzgtMTguMywyMS45OS0xNC41MiwxMi4xNS0zMS43LDE5LjQ0LTUxLjUzLDIxLjg4LTQxLjMzLDUuMDctODIuODUtOS40Ny0xMDMuNDctNDcuMDgtMjIuOC00MS41Ni0xMS40My05OS4wMywyOC41NS0xMjYuNDIsMTkuODQtMTMuNTksNDUuMDctMTguNDgsNjkuNjgtMTYuMjMsMjYuNDYsMi40Miw1MS42OSwxNS41OSw2Ni40OSwzNy45NCwxNC41NiwyMS45OSwxOC4xNSw0Ni42MiwxNy4wNSw3My4xOGgtMTM2LjdaTTg2MC43NiwyNDguMDFoODIuMjVjLS4xNS0xLjctLjM0LTMuMDMtLjU3LTMuOTktNC44Mi0xOS40Ny0yMC42MS0zMC4yNS00MC4xMi0yOS45MS0yMC45MS4zNi0zNy4yLDEzLjM0LTQxLjU2LDMzLjlaIi8+CiAgICA8cGF0aCBjbGFzcz0ic3QyIiBkPSJNMTEzOC42NSwxNzYuMTdoNjUuNTZjLTIwLjAzLDIxLjA1LTQ0LjksNDguMTUtNzQuNjMsODEuMjhsNzkuNDYsMTAwLjQ0cy4wMS4wMywwLC4wNGMwLDAtLjAyLjAxLS4wMywwaC02NS4zNmwtNTYuOTMtNzEuOTYtOC43Niw1Ljg0djY2LjExaC01Ni4yVjExMS4xMWg1Ni4yM3YxMzMuMjNsNjAuNjYtNjguMTdaIi8+CiAgPC9nPgogIDxnIGlkPSJURC1nbHlwaCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoOTk5LjY1MSAxNS44MDkpIHNjYWxlKDAuOTA0NDYpIj4KICAgIDxwYXRoIGNsYXNzPSJzdDEiIGQ9Ik0zNTcuMDUsMTA4LjAybC4wNCw1Ni45NS02NS41Ni0uMDV2MjEzLjJjLTkuNzEuMTUtMTkuODEuMjUtMjguOTUtMy42My05LjY0LTQuMDktMTYuNjEtMTEuMTQtMjAuOTEtMjEuMTUtMS45Ni00LjU4LTMuNDItOS4zOS00LjM4LTE0LjQzLS4zNS0xLjg2LS41NC0zLjc2LS41Ni01LjctLjA1LTMuOTktLjA3LTcuOTgtLjA3LTExLjk5LS4wMi05My4xOS0uMDItMTQ1LjMsMC0xNTYuMzRoLTc3LjAydi00My4yYzAtLjM2LjA4LS43MS4yNC0xLjAyLDEuMDktMi4yMSwxLjg0LTMuNTksMi4yNC00LjE1LDIuMDUtMi44Myw0LjA5LTUuNjUsNi4xLTguNDZsMTg4LjgtLjAyWiIvPgogICAgPHBhdGggY2xhc3M9InN0MiIgZD0iTTM1Ny4wOSwxNjQuOTZsLS4wNC01Ni45NWMxMC41Ni4xNCwyMC4zNSwxLjA1LDI5LjM1LDIuNzQsNC4zMi44MSw5LjQ1LDIuMjksMTUuMzksNC40NSw3LjMxLDIuNjUsMTQuNjMsNS44LDIxLjk0LDkuNDQuNzguMzksMi4wMywxLjIyLDMuNzUsMi41LDEuMS44MSwyLjM0LDEuNiwzLjc0LDIuMzcsNy44Myw0LjMxLDE0LjA4LDEwLjQ3LDIwLjcxLDE2LjE5LDIuODYsMi40Niw1LjM3LDUsNy41NCw3LjYxLDMuMywzLjk3LDYuNTksOC4xNiw5Ljg3LDEyLjU4LDMuNiw0Ljg2LDYuMzMsMTAuMjksOS4zMywxNS4zNiwyLjEzLDMuNiwzLjkyLDcuMzksNS4zOCwxMS4zNywyLjQ1LDYuNyw0Ljc4LDEzLjI2LDYuMjEsMTkuOCwxLjEzLDUuMTcsMS45LDkuNTksMi4yOSwxMy4yNy41OSw1LjUyLDEuMjEsMTEuNTMsMS4yNSwxNy41LjA1LDYuNzQtLjUyLDE0LjM5LTEuNzEsMjIuOTYtLjgxLDUuOC0yLjI1LDEwLjktNCwxNi41My0xLjAzLDMuMzItMS45Myw2LjAyLTIuNjgsOC4xMS0zLjc1LDEwLjM5LTguNDUsMTkuNTYtMTQuMDksMjcuNTItNC4zMiw2LjEtOS42OCwxMi41LTE2LjA4LDE5LjIxLTMuNjcsMy44NS04LjQsNy4yLTEyLjQ2LDEwLjY3LTEuOSwxLjYyLTMuOSwzLjExLTYuMDIsNC40Ni01LjI5LDMuMzktMTAuNTUsNi44Mi0xNi4yNyw5LjQtOC42MiwzLjg5LTE1Ljk5LDYuODEtMjIuMTIsOC43Ni02LjUzLDIuMDgtMTMuOSwzLjcyLTIyLjA5LDQuOTEtOS40MiwxLjM3LTE5LjQ0LDIuMDgtMzAuMDYsMi4xMi0xMS4yMy4wNC0xOS4wMi4wOS0yMy4zNy4xNXYtNTQuNjhjMi4yNi4wNiw0LjguMTcsNy42Mi4zMiw5LjY1LjUyLDE5LjIzLjI1LDI5LjY2LS41NywzLjk1LS4zMSw3LjQyLS43NCwxMC4zOS0xLjMsNC44OC0uOTIsOS43Ny0yLjQyLDE0LjY3LTQuNTMsMTEuMjktNC44NCwyMS4wMi0xMSwyOC45My0yMC40Nyw3Ljc5LTkuMzIsMTMuNDktMjAuNTEsMTYuNzUtMzEuOSwxLjg2LTYuNDgsMi43OC0xMy4xNiwyLjc4LTIwLjAzLDAtNi40NC0uNTEtMTIuMjYtMS41Mi0xNy40Ny0uNjktMy41OC0xLjgtNy42Ny0zLjMzLTEyLjI4LS45OS0yLjk4LTIuMDktNS41Ni0zLjMtNy43NS0yLjQyLTQuMzgtNS4wOC05LjU1LTguMzUtMTMuNC0yLTIuMzYtNC40MS01LjAyLTcuMjMtOC0xLjI0LTEuMzEtMi43NS0yLjYtNC41Mi0zLjg3LTQuNjMtMy4zMS05LjExLTYuOTEtMTQuNDgtOS4yNi0yLjAzLS44OS01LjUyLTIuMTgtMTAuNDgtMy44Ny03Ljk0LTIuNzEtMTUuNzMtNC4wNC0yMy4zNy0zLjk3WiIvPgogICAgPHBhdGggY2xhc3M9InN0MSIgZD0iTTMxNy42LDI3NS4yOWMtMy4xMi0zLjM4LTUuNi02Ljc1LTcuMjUtMTAuODgtNC4zNy0xMC45Ni00LjAxLTIxLjY5LDEuMDYtMzIuMTgsNy40My0xNS4zOSwyNS44Mi0yNC41NSw0Mi44Ny0yMC4yNiw3LjQ0LDEuODcsMTQuMDQsNi4wNSwxOS4yNSwxMS43LDMuMTIsMy4zOCw1LjYsNi43NSw3LjI1LDEwLjg4LDQuMzcsMTAuOTYsNC4wMiwyMS42OS0xLjA1LDMyLjE4LTcuNDMsMTUuMzktMjUuODIsMjQuNTUtNDIuODgsMjAuMjYtNy40NC0xLjg3LTE0LjA0LTYuMDUtMTkuMjQtMTEuN1oiLz4KICA8L2c+CiAgPGcgaWQ9InJhdyIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTIwLjE2NCAwKSI+CiAgICA8cGF0aCBjbGFzcz0ic3QxIiBkPSJNMTUzOS43MSwyMDYuNDVjMi4zNy00LjUzLDQuMDctNy42NSw1LjA5LTkuMzUsMTEuODYtMTkuNzcsMzUuODQtMjYuODgsNTguNDUtMjMuOTctLjIyLDE4LjczLS40OCwzNy41Mi0uNjQsNTYuMS0yMi45LTUuMjQtNDYuNTktMi4xNC01Ny4zLDIxLjM3LTMuMDksNi43OS00LjY0LDEzLjk2LTQuNjUsMjEuNTMtLjAzLDMyLjU3LS4wNSw2MS4xMy0uMDQsODUuNjhoLTU2LjE4di0xODEuNThoNTUuMjd2MzAuMjJaIi8+CiAgICA8cGF0aCBjbGFzcz0ic3QxIiBkPSJNMTczMy44MSwzMzcuM2MtOC44NywxMC4wMi0xOS40MSwxNi45MS0zMS42NCwyMC42OC00My4wMiwxMy4yNC05NC44Ni03LjMtOTAuOS01OS42NS40NS01Ljk2LDEuNTktMTEuMzEsMy40NC0xNi4wNSwxMS40OC0yOS41LDQzLjI5LTM3LjEyLDcxLjYtMzcuNTgsMTQuOTQtLjI0LDMwLjA5LjEzLDQ1Ljk5LDEuMjEuOTEtMjIuMDItMTUuMi0zMS41OC0zNC41MS0zMi4yLTExLjY2LS4zOC0yMi44NiwxLjczLTMzLjk4LDUuNDQtOS4zNSwzLjExLTE3LjUyLDguMTItMjQuNTEsMTUuMDEtNC41NC0xNC4wOS05LjktMjguNjItMTYuMDgtNDMuNTcsMjguOTctMTUuOTYsNjAuMTEtMjIuMTYsOTMuNDItMTguNiwxMS40NSwxLjIzLDIyLjM0LDQuMTgsMzIuNjUsOC44NywyNi4zNiwxMS45NywzNy45MSwzNi41NSwzOCw2NC41Mi4xMSwzNS41OC4xOCw3My4wNy4yLDExMi40N2gtNTMuNjh2LTIwLjU1Wk0xNzMyLjUxLDI3OS45N2MtMTMuMzMtLjEyLTI1LjQtLjA5LTM2LjIuMDgtMTAuNzEuMTgtMjQuMTEsMi40LTI5LjQ3LDEzLjEzLTIuMiw0LjQtMi41MSw5LjA3LS45MywxNC4wMiw0LjcxLDE0Ljc3LDI1LjI3LDE3LDM3LjE3LDEzLjksMTkuNzQtNS4xNSwzMS4wMy0xOS45OCwyOS40My00MS4xM1oiLz4KICAgIDxwYXRoIGNsYXNzPSJzdDEiIGQ9Ik0xOTM2LjE5LDI1My40OGMtMTAuMjMsMzMuMDUtMjEuNTMsNjcuODItMzMuOSwxMDQuMzNoLTUwLjQxYy0xNi45Mi00OS4xMy0zNy4xLTEwNi45OC02MC41NS0xNzMuNTMtLjQ2LTEuMzEtMS4yNS0zLjkxLTIuMzYtNy44Mmg1Ny4wOWM2LjczLDIyLjc1LDE0Ljk5LDQ5LjQxLDI0Ljc4LDc5Ljk2LDMuMDksOS42NCw1Ljk2LDIwLjgyLDguMTIsMjguMDUsMi4wMi03LjMzLDMuOTUtMTMuODgsNS43OS0xOS42NSw3LjA1LTIyLjEyLDE2LjY0LTUxLjY0LDI4Ljc2LTg4LjU1aDQ0Ljk3YzYuOTUsMjEuMTYsMjIuODYsNjYuOTIsMzUuMzgsMTA3Ljk0bDMyLjc5LTEwNy43N2g1Ni4yOWwtNjIuNTQsMTgxLjVoLTUwLjA1Yy0xMS43My0zNC4zMi0yMy4xMS02OS4xNC0zNC4xNi0xMDQuNDZaIi8+CiAgPC9nPgo8L3N2Zz4K" alt="TekDraw"></div>
 <p>Your Technical Drawing Solutions — B2B Tekla steel detailing for fabricators, PEB makers and
 structural engineers. Dhaka, Bangladesh · GMT+6</p>
-<p><a href="mailto:info@tekdraw.com" style="color:var(--cyan)">info@tekdraw.com</a></p></div>
+<p><a href="https://wa.me/8801339396660?text=Hi%20TekDraw%2C%20I%20need%20steel%20detailing.%20My%20project%3A%20" target="_blank" rel="noopener" style="color:var(--cyan)">WhatsApp +880 1339-396660</a><br><a href="mailto:info@tekdraw.com" style="color:var(--cyan)">info@tekdraw.com</a></p></div>
 <div><h3>Services</h3><nav><a href="#services">Structural detailing</a><a href="#services">Stairs &amp; platforms</a><a href="#services">PEB detailing</a><a href="#process">Workflow &amp; QA</a></nav></div>
 <div><h3>Deliverables</h3><nav><a href="#deliverables">Shop &amp; erection drawings</a><a href="#deliverables">NC / DXF / KSS files</a><a href="#deliverables">BOM &amp; bolt lists</a><a href="#work">Sample sheets</a></nav></div>
-<div><h3>Start</h3><nav><a href="#contact">Send a drawing set</a><a href="#contact" data-sample-link>Free sample detail</a><a href="#pricing">Pricing models</a><a href="#faq">FAQ</a><a href="https://www.linkedin.com/company/tekdraw" target="_blank" rel="noopener">LinkedIn</a></nav></div>
+<div><h3>Start</h3><nav><a href="https://wa.me/8801339396660?text=Hi%20TekDraw%2C%20I%20need%20steel%20detailing.%20My%20project%3A%20" target="_blank" rel="noopener">WhatsApp TekDraw</a><a href="#contact">Send a drawing set</a><a href="#contact" data-sample-link>Free sample detail</a><a href="#pricing">Pricing models</a><a href="#faq">FAQ</a><a href="https://www.linkedin.com/company/tekdraw" target="_blank" rel="noopener">LinkedIn</a></nav></div>
 </div>
 <div class="foot-base"><span>© 2026 TekDraw Solutions</span>
 <span>Tekla Structures and AutoCAD are trademarks of their owners; TekDraw is not affiliated with them.</span></div>
@@ -878,34 +887,44 @@ faqs.forEach(function(d){d.addEventListener('toggle',function(){
   if(d.open)faqs.forEach(function(o){if(o!==d)o.open=false;});
 });});
 
-/* free-sample links preselect scope */
-var scope=document.getElementById('f-scope');
+/* free-sample links prefill the short message */
+var msgBox=document.getElementById('f-msg');
 document.querySelectorAll('[data-sample-link]').forEach(function(a){
-  a.addEventListener('click',function(){scope.selectedIndex=0;});
+  a.addEventListener('click',function(){
+    if(msgBox&&!msgBox.value.trim())msgBox.value='Free sample — one detail: ';
+  });
 });
 
-/* RFQ mock: mailto draft + copy only */
+/* short contact: WhatsApp primary, email + copy fallbacks.
+   Nothing is sent by this page — it only opens WhatsApp / your email app
+   with the message filled in; you attach drawings and tap send there. */
 var form=document.getElementById('quoteForm'),status=document.getElementById('formStatus');
 function val(id){return document.getElementById(id).value.trim();}
-function summary(){
-  return ['Name: '+val('f-name'),'Company: '+(val('f-company')||'-'),'Email: '+val('f-email'),
-  'Project type: '+val('f-type'),'Scope: '+val('f-scope'),'Approx. tonnage: '+(val('f-tonnage')||'-'),
-  'Units: '+val('f-units'),'Deadline: '+(val('f-deadline')||'-'),'Input stage: '+val('f-stage'),
-  'Standards / title block: '+(val('f-standards')||'-'),'NDA requested: '+(document.getElementById('f-nda').checked?'Yes':'No'),
-  'Files to attach: '+(val('f-files')||'-'),'','Job notes:',val('f-msg')||'-'].join('\n');
+function message(){
+  var lines=['Hi TekDraw, I need steel detailing.'];
+  if(val('f-name'))lines.push('Name: '+val('f-name'));
+  if(val('f-contact'))lines.push('Reply to: '+val('f-contact'));
+  lines.push('My project: '+(val('f-msg')||''));
+  return lines.join('\n');
+}
+function openLink(href){
+  var a=document.createElement('a');a.href=href;a.target='_blank';a.rel='noopener';
+  document.body.appendChild(a);a.click();a.remove();
 }
 form.addEventListener('submit',function(e){
   e.preventDefault();
-  var subject=(val('f-scope').indexOf('Free sample')===0?'Free sample request':'Detailing quote request')+' — TekDraw';
-  var href='mailto:info@tekdraw.com?subject='+encodeURIComponent(subject)+
-    '&body='+encodeURIComponent(summary()+'\n\n(Attach your drawing set to this email.)');
-  status.textContent='Opening your email app with the draft addressed to info@tekdraw.com — attach your drawing set there before sending.';
+  status.textContent='Opening WhatsApp with your message ready — attach your drawing there, then tap send.';
   status.classList.add('show');
-  var a=document.createElement('a');a.href=href;document.body.appendChild(a);a.click();a.remove();
+  openLink('https://wa.me/8801339396660?text='+encodeURIComponent(message()));
+});
+document.getElementById('emailBtn').addEventListener('click',function(){
+  status.textContent='Opening your email app addressed to info@tekdraw.com — attach your drawing set there before sending.';
+  status.classList.add('show');
+  openLink('mailto:info@tekdraw.com?subject='+encodeURIComponent('Steel detailing quote — TekDraw')+'&body='+encodeURIComponent(message()+'\n\n(Attach your drawing set to this email.)'));
 });
 document.getElementById('copyBtn').addEventListener('click',function(){
-  var text=summary();
-  function done(){status.textContent='Summary copied. Paste it into an email to info@tekdraw.com and attach your drawing set.';status.classList.add('show');}
+  var text=message();
+  function done(){status.textContent='Message copied. Paste it into WhatsApp (+880 1339-396660) or an email to info@tekdraw.com, and attach your drawing.';status.classList.add('show');}
   if(navigator.clipboard&&navigator.clipboard.writeText){
     navigator.clipboard.writeText(text).then(done,function(){status.textContent=text;status.classList.add('show');});
   }else{status.textContent=text;status.classList.add('show');}
