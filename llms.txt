@@ -1,0 +1,25 @@
+# TekDraw
+
+> TekDraw is a Tekla Structures steel detailing studio in Dhaka, Bangladesh (GMT+6). It produces shop drawings, erection drawings, GA drawings, BOM/MTO and NC/DXF files for fabricators, PEB makers and structural engineers. The engineer of record sets the design and code; TekDraw raises doubts as RFIs.
+
+## Services
+- Structural steel detailing: frames, floors, bracing, connections, GA, erection and shop drawings, BOM/MTO, bolt lists, NC/DXF.
+- Stairs, platforms and rails: stringers, treads, handrails, ladders, platforms, support steel.
+- Pre-engineered buildings (PEB): portal frames, purlins, girts, bracing, anchor bolt and erection plans.
+
+## Deliverables
+PDF and DWG shop and erection drawings, Tekla model, IFC, NC/DSTV, DXF, material lists, assembly/part lists, bolt lists, MIS/KSS/STP files where agreed. Metric or imperial.
+
+## Pages
+- [Home](https://tekdraw.com/): services, sample sheets, workflow, pricing models, FAQ, contact.
+- [Services](https://tekdraw.com/#services)
+- [Deliverables](https://tekdraw.com/#deliverables)
+- [Pricing models](https://tekdraw.com/#pricing)
+- [FAQ](https://tekdraw.com/#faq)
+- [Contact](https://tekdraw.com/#contact)
+
+## Contact
+- Email: info@tekdraw.com
+- WhatsApp: +880 1339-396660
+- LinkedIn: https://www.linkedin.com/company/tekdraw
+- Free sample: one connection, stair or platform detail.
