@@ -1,6 +1,6 @@
 # TekDraw
 
-> TekDraw is a Tekla Structures steel detailing studio in Dhaka, Bangladesh (GMT+6). It produces shop drawings, erection drawings, GA drawings, BOM/MTO and NC/DXF files for fabricators, PEB makers and structural engineers. The engineer of record sets the design and code; TekDraw raises doubts as RFIs.
+> TekDraw is a steel building detailer and Tekla Structures steel detailing studio in Dhaka, Bangladesh (GMT+6). It is a detailer, not a steel building designer (engineer of record) or developer/builder. It produces shop drawings, erection drawings, GA drawings, BOM/MTO and NC/DXF files for fabricators, PEB makers and structural engineers. The engineer of record sets the design and code; TekDraw raises doubts as RFIs.
 
 ## Services
 - Structural steel detailing: frames, floors, bracing, connections, GA, erection and shop drawings, BOM/MTO, bolt lists, NC/DXF.
@@ -16,6 +16,7 @@ PDF and DWG shop and erection drawings, Tekla model, IFC, NC/DSTV, DXF, material
 - [Structural steel detailing](https://tekdraw.com/services/structural-steel-detailing/)
 - [Miscellaneous steel detailing](https://tekdraw.com/services/miscellaneous-steel-detailing/): stairs, platforms, rails, ladders.
 - [PEB detailing](https://tekdraw.com/services/peb-detailing/): pre-engineered buildings.
+- [Steel building detailer in Bangladesh](https://tekdraw.com/steel-building-detailer-bangladesh/): designer vs developer vs detailer, services and deliverables.
 - [Sample sheets](https://tekdraw.com/sample-sheets/): sample sheets and free sample detail.
 - [Process](https://tekdraw.com/process/): workflow, QA, RFI tracking, guarantee terms.
 - [Pricing](https://tekdraw.com/pricing/): fixed, hourly and hybrid pricing models.
