@@ -11,12 +11,16 @@
 PDF and DWG shop and erection drawings, Tekla model, IFC, NC/DSTV, DXF, material lists, assembly/part lists, bolt lists, MIS/KSS/STP files where agreed. Metric or imperial.
 
 ## Pages
-- [Home](https://tekdraw.com/): services, sample sheets, workflow, pricing models, FAQ, contact.
-- [Services](https://tekdraw.com/#services)
-- [Deliverables](https://tekdraw.com/#deliverables)
-- [Pricing models](https://tekdraw.com/#pricing)
-- [FAQ](https://tekdraw.com/#faq)
-- [Contact](https://tekdraw.com/#contact)
+- [Home](https://tekdraw.com/): Tekla steel detailing services overview.
+- [Services](https://tekdraw.com/services/): all services and deliverables.
+- [Structural steel detailing](https://tekdraw.com/services/structural-steel-detailing/)
+- [Miscellaneous steel detailing](https://tekdraw.com/services/miscellaneous-steel-detailing/): stairs, platforms, rails, ladders.
+- [PEB detailing](https://tekdraw.com/services/peb-detailing/): pre-engineered buildings.
+- [Sample sheets](https://tekdraw.com/sample-sheets/): sample sheets and free sample detail.
+- [Process](https://tekdraw.com/process/): workflow, QA, RFI tracking, guarantee terms.
+- [Pricing](https://tekdraw.com/pricing/): fixed, hourly and hybrid pricing models.
+- [FAQ](https://tekdraw.com/faq/)
+- [Contact](https://tekdraw.com/contact/): send a drawing set.
 
 ## Contact
 - Email: info@tekdraw.com

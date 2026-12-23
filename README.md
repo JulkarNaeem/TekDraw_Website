@@ -2,7 +2,16 @@
 
 TekDraw — Your Technical Drawing Solutions (tekdraw.com)
 
-A one-page site for TekDraw Solutions, a Tekla steel detailing studio in Dhaka. Sections: hero drawing sheet with title block, services, sample sheets, process, free sample offer, and contact. All drawings are illustrative samples with placeholder values.
+A multi-page site for TekDraw Solutions, a Tekla steel detailing studio in Dhaka. Pages: home,
+services hub, structural steel detailing, miscellaneous steel detailing (stairs, platforms, rails),
+PEB detailing, sample sheets, process, pricing, FAQ and contact. All drawings are illustrative
+samples with placeholder values.
+
+Each page is a folder with an `index.html` (for example
+`services/structural-steel-detailing/index.html` serves
+`/services/structural-steel-detailing/`). All pages share `styles.css` and `site.js` in the
+repository root. When adding a page, give it a unique title, meta description and canonical, link
+it from the nav or footer, and add it to `sitemap.xml` and `llms.txt`.
 
 ## Deploying on Vercel
 
