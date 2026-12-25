@@ -416,6 +416,18 @@ figcaption{font-size:.8rem;color:var(--muted);padding:10px 2px 0;display:flex;ju
 .deliv div:hover span{color:rgba(255,255,255,.85)}
 .deliv div:hover .ext{color:var(--cyan)}
 /* samples */
+.proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.proj{background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column}
+.proj figure{margin:0;background:var(--card);border-bottom:1px solid var(--line);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;padding:14px}
+.proj figure img{width:100%;height:100%;object-fit:contain;display:block;mix-blend-mode:multiply;filter:brightness(1.06)}
+.proj-body{padding:20px 22px 24px}
+.proj-tag{font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.proj h3{margin:8px 0 6px;font-size:1.2rem;font-weight:700}
+.proj-meta{margin:0;font-weight:600;color:var(--navy);font-size:.95rem}
+.proj-meta2{margin:2px 0 10px;color:var(--muted);font-size:.88rem}
+.proj-body p:last-child{margin:0;font-size:.95rem}
+@media(max-width:1020px){.proj-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.proj-grid{grid-template-columns:1fr}}
 .sample-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
 .sample{background:var(--card);border:1px solid var(--line);border-radius:0;padding:0;text-align:left;cursor:pointer;width:100%;overflow:hidden;transition:border-color .18s}
 .sample:hover{border-color:var(--navy)}
@@ -671,7 +683,7 @@ footer .fbrand .brand-icon{height:40px;width:40px}
 <a class="btn small mobile-cta" href="#contact">Schedule a Call</a>
 <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">Menu</button>
 <nav class="main" id="mainNav">
-<a href="#why">about</a><a href="#services">services</a><a href="#deliverables">deliverables</a><a href="#work">samples</a><a href="#faq">faq</a><a href="#contact">contact</a>
+<a href="#why">about</a><a href="#services">services</a><a href="#projects">projects</a><a href="#deliverables">deliverables</a><a href="#work">samples</a><a href="#faq">faq</a><a href="#contact">contact</a>
 <a class="nav-mail" href="mailto:info@tekdraw.com">info@tekdraw.com</a>
 </nav>
 <div class="head-contact"><a href="mailto:info@tekdraw.com">info@tekdraw.com</a><span>Dhaka, Bangladesh · GMT+6</span></div>
@@ -847,6 +859,33 @@ Hover any cell.</p>
 judge the sheet, the marks and the notes before sending a full set.</p></div>
 <div class="sec-cta" style="justify-content:center"><a class="btn cyan" href="#contact">Request a free sample</a></div>
 <p class="hint">Need a format not listed? Ask us on WhatsApp — if Tekla can export it, we will advise.</p>
+</div></section>
+
+<!-- SELECTED WORK -->
+<section class="block reveal" id="projects"><div class="wrap">
+<h2>Selected work</h2>
+<p class="sub">Real Tekla models from recent jobs — PEB, multi-storey frames, stairs and access steel. Selected 3D views only: client names and fabrication sheets stay private, and are shared only under agreement.</p>
+<div class="proj-grid">
+<article class="proj"><figure><img src="https://res.cloudinary.com/julkarnaeem/image/upload/f_auto,q_auto,c_limit,w_900/v1789707918/JN-PRJ-004-3D-SCREENSHOT-01.png" alt="3D Tekla model view of the industrial chemical storage building" width="900" height="640" loading="lazy"></figure>
+<div class="proj-body"><span class="proj-tag">PEB / Industrial</span><h3>Industrial chemical storage building</h3><p class="proj-meta">Gazipur, Bangladesh · 300 t</p><p class="proj-meta2">5,000 m² · 2026</p><p>PEB building with a tapered extension shed, internal mezzanine and canopy.</p></div></article>
+<article class="proj"><figure><img src="https://res.cloudinary.com/julkarnaeem/image/upload/f_auto,q_auto,c_limit,w_900/v1789708828/JN-PRJ-003-3D-SCREENSHOT-01.png" alt="3D Tekla model view of the six-storey government head office" width="900" height="640" loading="lazy"></figure>
+<div class="proj-body"><span class="proj-tag">Multi-storey</span><h3>Six-storey government head office</h3><p class="proj-meta">Dhaka, Bangladesh · 200 t</p><p class="proj-meta2">1,462 m² · 2024</p><p>Six storeys with lift core, stair, shear-wall interfaces, bracing and mezzanine.</p></div></article>
+<article class="proj"><figure><img src="assets/work/production-building.webp" alt="3D Tekla model view of the production building" width="900" height="640" loading="lazy"></figure>
+<div class="proj-body"><span class="proj-tag">PEB / Industrial</span><h3>Production building</h3><p class="proj-meta">Gazipur, Bangladesh · 183.7 t</p><p class="proj-meta2">2026</p><p>PEB main building with lean-to shed and two-storey extension.</p></div></article>
+<article class="proj"><figure><img src="https://res.cloudinary.com/julkarnaeem/image/upload/f_auto,q_auto,c_limit,w_900/v1789709357/JN-PRJ-002-3D-SCREENSHOT-01.png" alt="3D Tekla model view of the multi-storey office extension" width="900" height="640" loading="lazy"></figure>
+<div class="proj-body"><span class="proj-tag">Multi-storey</span><h3>Multi-storey office extension</h3><p class="proj-meta">Khilgaon, Dhaka · 75 t</p><p class="proj-meta2">942 m² · 2025</p><p>Three-storey office extension with stair, mezzanine and shed, across two building portions.</p></div></article>
+<article class="proj"><figure><img src="https://res.cloudinary.com/julkarnaeem/image/upload/f_auto,q_auto,c_limit,w_900/v1790419349/JN-PRJ-006-3D-SCREENSHOT-01.webp" alt="3D Tekla model view of the flyover steel support structure" width="900" height="640" loading="lazy"></figure>
+<div class="proj-body"><span class="proj-tag">Infrastructure</span><h3>Flyover steel support structure</h3><p class="proj-meta">Hong Kong, China · ≈70 t</p><p class="proj-meta2">110 m² · 2023</p><p>Braced main frame with platform and supporting steelwork, site-welded connections.</p></div></article>
+<article class="proj"><figure><img src="assets/work/factory-two-buildings.webp" alt="3D Tekla model view of the factory, two connected buildings" width="900" height="640" loading="lazy"></figure>
+<div class="proj-body"><span class="proj-tag">PEB / Industrial</span><h3>Factory, two connected buildings</h3><p class="proj-meta">Gazipur, Bangladesh</p><p class="proj-meta2">1,672 m² · 2026</p><p>Two connected PEB buildings with pipe columns inside.</p></div></article>
+<article class="proj"><figure><img src="assets/work/marshalling-shed.webp" alt="3D Tekla model view of the marshalling shed" width="900" height="640" loading="lazy"></figure>
+<div class="proj-body"><span class="proj-tag">Structural</span><h3>Marshalling shed</h3><p class="proj-meta">Gazipur, Bangladesh · 40.2 t</p><p class="proj-meta2">463 m² footprint · 2025</p><p>Two-level shed with floor deck, stair and side canopies.</p></div></article>
+<article class="proj"><figure><img src="https://res.cloudinary.com/julkarnaeem/image/upload/f_auto,q_auto,c_limit,w_900/v1789709866/JN-PRJ-001-3D-SCREENSHOT-01.png" alt="3D Tekla model view of the poolside restaurant shed" width="900" height="640" loading="lazy"></figure>
+<div class="proj-body"><span class="proj-tag">PEB / Commercial</span><h3>Poolside restaurant shed</h3><p class="proj-meta">Inani, Cox’s Bazar · 17 t</p><p class="proj-meta2">384.6 m² · 2026</p><p>Single-storey pre-engineered restaurant shed beside a resort pool.</p></div></article>
+<article class="proj"><figure><img src="https://res.cloudinary.com/julkarnaeem/image/upload/f_auto,q_auto,c_limit,w_900/v1789454318/JN-PRJ-005-3D-SCREENSHOT-01.png" alt="3D Tekla model view of the maintenance walkway with caged ladder" width="900" height="640" loading="lazy"></figure>
+<div class="proj-body"><span class="proj-tag">Stairs / Platforms</span><h3>Maintenance walkway with caged ladder</h3><p class="proj-meta">Chattogram, Bangladesh · 4.4 t</p><p class="proj-meta2">35 m² · 2023</p><p>Walkway, caged ladder and handrails for maintenance access.</p></div></article>
+</div>
+<div class="sec-cta"><a class="btn" href="#contact">Send a drawing set</a><p>Weights and areas as recorded for each job. Tell us your project and we will show the closest match.</p></div>
 </div></section>
 
 <!-- SAMPLES -->
