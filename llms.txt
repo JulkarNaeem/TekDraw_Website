@@ -17,6 +17,7 @@ PDF and DWG shop and erection drawings, Tekla model, IFC, NC/DSTV, DXF, material
 - [Miscellaneous steel detailing](https://tekdraw.com/services/miscellaneous-steel-detailing/): stairs, platforms, rails, ladders.
 - [PEB detailing](https://tekdraw.com/services/peb-detailing/): pre-engineered buildings.
 - [Steel building detailer in Bangladesh](https://tekdraw.com/steel-building-detailer-bangladesh/): designer vs developer vs detailer, services and deliverables.
+- [Projects](https://tekdraw.com/projects/): selected projects with 3D model views.
 - [Sample sheets](https://tekdraw.com/sample-sheets/): sample sheets and free sample detail.
 - [Process](https://tekdraw.com/process/): workflow, QA, RFI tracking, guarantee terms.
 - [Pricing](https://tekdraw.com/pricing/): fixed, hourly and hybrid pricing models.
