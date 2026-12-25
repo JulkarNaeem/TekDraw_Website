@@ -170,7 +170,7 @@ figcaption{font-size:.8rem;color:var(--muted);padding:10px 2px 0;display:flex;ju
 .sample{background:var(--card);border:1px solid var(--line);border-radius:0;padding:0;text-align:left;cursor:pointer;width:100%;overflow:hidden;transition:border-color .18s}
 .sample:hover{border-color:var(--navy)}
 .sample .fig{display:block;padding:0;background:var(--paper);border-bottom:1px solid var(--line)}
-.sample .fig img{width:100%;height:auto;aspect-ratio:726/930;object-fit:cover;object-position:top;display:block}
+.sample .fig img{width:100%;height:auto;aspect-ratio:2000/1411;object-fit:contain;display:block}
 .case-img{width:calc(100% + 76px);max-width:none;height:320px;object-fit:cover;object-position:center;display:block;margin:-38px -38px 28px}
 .case-img.sheet{object-fit:contain;background:#fff;padding:10px 0}
 .hero-fig img,.why-fig img,.svc-media img,.sample .fig img,.case-img.sheet{mix-blend-mode:multiply;filter:brightness(1.06)}
