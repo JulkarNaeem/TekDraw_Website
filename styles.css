@@ -140,7 +140,7 @@ figcaption{font-size:.8rem;color:var(--muted);padding:10px 2px 0;display:flex;ju
 .svc-link span{transition:transform .2s ease;color:var(--navy)}
 .svc-link:hover span{transform:translate(3px,-3px)}
 .svc-cta{background:var(--navy);padding:46px 52px;display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center;justify-content:space-between;margin-top:8px}
-.svc-cta h3{color:#fff;font-size:clamp(1.45rem,2.4vw,1.9rem);font-weight:800;margin:0 0 8px}
+.svc-cta h2,.svc-cta h3{color:#fff;font-size:clamp(1.45rem,2.4vw,1.9rem);font-weight:800;margin:0 0 8px}
 .svc-cta p{margin:0;color:rgba(255,255,255,.85);max-width:38rem}
 .svc-cta .btn{flex:0 0 auto}
 /* deliverables — centered, hairline grid, hover invert */
